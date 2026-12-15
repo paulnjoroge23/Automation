@@ -5,3 +5,9 @@ Automating things
 
 ## Cloning the repo
 git clone https://github.com/paulnjoroge23/Automation
+
+## Motivation
+
+## Quick Start
+
+## Usage
